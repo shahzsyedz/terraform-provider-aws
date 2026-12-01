@@ -10,7 +10,7 @@
   </picture>
 </a>
 
-# Terraform AWS Provider
+# Terraform AWS Provider one
 
 [![Forums][discuss-badge]][discuss]
 
