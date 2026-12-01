@@ -9,7 +9,7 @@
     <img src=".github/terraform_logo_light.svg" alt="Terraform logo" title="Terraform" align="right" height="50">
   </picture>
 </a>
-# Terraform AWS Provider
+# Terraform AWS Provider..
 
 [![Forums][discuss-badge]][discuss]
 
